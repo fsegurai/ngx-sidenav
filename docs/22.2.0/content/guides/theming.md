@@ -76,4 +76,4 @@ in [Customization](customization.md).
 
 `badgeColor: 'class'` reads `--badge-class`. Built-in names: `class`, `constant`, `decorator`, `directive`,
 `element`, `enum`, `function`, `interface`, `pipe`, `impure-pipe`, `module`, `alias`, `block`, `deprecated` and
-`custom`. Any other name works once you define its variable.
+`custom`. Any other name works once you define its variable. An undefined variable falls back to the accent color (since 22.2.0).
